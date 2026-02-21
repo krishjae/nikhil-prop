@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nikhil P — Web Developer & UX/UI Designer Portfolio</title>
+    <meta name="description"
+        content="Nikhil P is an aspiring web developer with a strong foundation in front-end technologies, React, Tailwind CSS, MySQL, MongoDB, and UX/UI design. Explore my projects and let's build something amazing together.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- ========== PRELOADER ========== -->
+    <div id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-ring"></div>
+            <span class="preloader-text">NIKHIL P</span>
+        </div>
+    </div>
+
+    <!-- ========== CURSOR FOLLOWER ========== -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- ========== NAVIGATION ========== -->
+    <header id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <rect x="2" y="2" width="28" height="28" rx="6" stroke="currentColor" stroke-width="2" />
+                        <path d="M10 22V10l6 8 6-8v12" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <circle cx="25" cy="7" r="2" fill="var(--accent)" />
+                    </svg>
+                </span>
+                <span class="logo-text">Nikhil<span class="accent">P</span></span>
+            </a>
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#portfolio" class="nav-link">Projects</a>
+                <a href="#certifications" class="nav-link">Certifications</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-primary nav-cta">Let's Talk</a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section id="home" class="hero">
+        <div class="hero-bg-elements">
+            <div class="hero-glow hero-glow-1"></div>
+            <div class="hero-glow hero-glow-2"></div>
+            <div class="hero-grid-overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <div class="hero-badge reveal-up">
+                    <span class="badge-dot"></span>
+                    Open to Opportunities
+                </div>
+                <h1 class="hero-title reveal-up">
+                    Hi, I'm<br>
+                    <span class="hero-title-accent">Nikhil P</span><br>
+                    Web <span class="hero-title-outline">Developer</span>
+                </h1>
+                <p class="hero-description reveal-up">
+                    Aspiring Web Developer with a strong foundation in front-end technologies, programming, and
+                    databases — delivering efficient, user-focused digital solutions while continuously enhancing
+                    technical expertise.
+                </p>
+                <div class="hero-buttons reveal-up">
+                    <a href="#portfolio" class="btn btn-primary btn-lg">
+                        <span>View My Projects</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M7 17L17 7M17 7H7M17 7V17" />
+                        </svg>
+                    </a>
+                    <a href="#about" class="btn btn-ghost btn-lg">
+                        <span>Know More</span>
+                    </a>
+                </div>
+                <div class="hero-stats reveal-up">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="3">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Projects Built</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="5">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Certifications</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="6">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Tech Skills</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image reveal-up">
+                <div class="hero-image-wrapper">
+                    <img src="images/nikki.jpg" alt="Nikhil P — Web Developer & UX/UI Designer" loading="eager">
+                    <div class="hero-image-border"></div>
+                    <div class="hero-image-badge">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                        </svg>
+                        <span>MCA Student</span>
+                    </div>
+                </div>
+                <div class="hero-float-card float-card-1">
+                    <div class="float-card-icon">💻</div>
+                    <div class="float-card-text">
+                        <strong>React.js</strong>
+                        <span>Front-End Dev</span>
+                    </div>
+                </div>
+                <div class="hero-float-card float-card-2">
+                    <div class="float-card-icon">🎨</div>
+                    <div class="float-card-text">
+                        <strong>UX/UI</strong>
+                        <span>Design</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-dot"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- ========== BRAND MARQUEE ========== -->
+    <section class="marquee-section">
+        <div class="marquee-track">
+            <div class="marquee-content">
+                <span class="marquee-item">REACT</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">TAILWIND</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">MYSQL</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">MONGODB</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">UX DESIGN</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">LEADERSHIP</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">REACT</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">TAILWIND</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">MYSQL</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">MONGODB</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">UX DESIGN</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">LEADERSHIP</span>
+                <span class="marquee-separator">✦</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image reveal-left">
+                    <div class="about-image-wrapper">
+                        <img src="images/nikki.jpg" alt="About Nikhil P">
+                        <div class="about-exp-badge">
+                            <span class="exp-number">MCA</span>
+                            <span class="exp-text">2024-2026<br>In Progress</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <div class="section-label reveal-up">
+                        <span class="label-line"></span>
+                        About Me
+                    </div>
+                    <h2 class="section-title reveal-up">
+                        Passionate About Building<br>
+                        <span class="accent">Digital Experiences</span>
+                    </h2>
+                    <p class="about-text reveal-up">
+                        I'm Nikhil P, an aspiring Web Developer with a strong foundation in front-end technologies,
+                        programming, and databases. I aim to contribute to innovative projects by delivering efficient,
+                        user-focused digital solutions while continuously enhancing technical expertise and supporting
+                        organizational growth.
+                    </p>
+                    <p class="about-text reveal-up">
+                        Currently pursuing my <strong>Master of Computer Applications (MCA)</strong> at Lourdes Matha
+                        College of Science and Technology (2024–2026), after completing my <strong>Bachelor of Computer
+                            Applications (BCA)</strong> from Christ Nagar College, Maranalloor (2021–2024). I'm also a
+                        Student Lead at the Innovation and Entrepreneurship Development Centre.
+                    </p>
+                    <div class="about-skills reveal-up">
+                        <div class="skill-tag">React</div>
+                        <div class="skill-tag">Tailwind CSS</div>
+                        <div class="skill-tag">MySQL</div>
+                        <div class="skill-tag">MongoDB</div>
+                        <div class="skill-tag">UX/UI Design</div>
+                        <div class="skill-tag">Leadership</div>
+                        <div class="skill-tag">Strategic Thinking</div>
+                    </div>
+                    <a href="#portfolio" class="btn btn-primary reveal-up">
+                        <span>View My Projects</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M7 17L17 7M17 7H7M17 7V17" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SERVICES SECTION ========== -->
+    <section id="services" class="services section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label reveal-up">
+                    <span class="label-line"></span>
+                    What I Do
+                </div>
+                <h2 class="section-title reveal-up">
+                    Services I <span class="accent">Offer</span>
+                </h2>
+                <p class="section-subtitle reveal-up">
+                    From concept to deployment, I build modern web applications with clean code and stunning user
+                    experiences.
+                </p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal-up">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M16 18l6-6-6-6M8 6l-6 6 6 6" />
+                        </svg>
+                    </div>
+                    <span class="service-number">01</span>
+                    <h3 class="service-title">Front-End Development</h3>
+                    <p class="service-desc">Building responsive, interactive web applications using React.js, Tailwind
+                        CSS, and modern JavaScript with a focus on performance and accessibility.</p>
+                    <a href="#contact" class="service-link">
+                        Get In Touch
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                </div>
+                <div class="service-card reveal-up">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <rect x="2" y="3" width="20" height="14" rx="2" />
+                            <path d="M8 21h8M12 17v4" />
+                        </svg>
+                    </div>
+                    <span class="service-number">02</span>
+                    <h3 class="service-title">UX/UI Design</h3>
+                    <p class="service-desc">Designing intuitive, user-centered interfaces with modern aesthetics.
+                        Creating wireframes, prototypes, and design systems that delight users.</p>
+                    <a href="#contact" class="service-link">
+                        Get In Touch
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                </div>
+                <div class="service-card reveal-up">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                        </svg>
+                    </div>
+                    <span class="service-number">03</span>
+                    <h3 class="service-title">Full Stack Development</h3>
+                    <p class="service-desc">End-to-end web development with MySQL, MongoDB on the backend and React on
+                        the front-end. From database design to deployment.</p>
+                    <a href="#contact" class="service-link">
+                        Get In Touch
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                </div>
+                <div class="service-card reveal-up">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path
+                                d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z" />
+                            <path d="M3.27 6.96L12 12.01l8.73-5.05M12 22.08V12" />
+                        </svg>
+                    </div>
+                    <span class="service-number">04</span>
+                    <h3 class="service-title">Data Analytics</h3>
+                    <p class="service-desc">Transforming raw business data into actionable insights using machine
+                        learning and predictive analytics for smarter decision-making.</p>
+                    <a href="#contact" class="service-link">
+                        Get In Touch
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PORTFOLIO / PROJECTS SECTION ========== -->
+    <section id="portfolio" class="portfolio section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label reveal-up">
+                    <span class="label-line"></span>
+                    My Work
+                </div>
+                <h2 class="section-title reveal-up">
+                    Featured <span class="accent">Projects</span>
+                </h2>
+                <p class="section-subtitle reveal-up">
+                    Real-world applications I've designed and developed using modern technologies.
+                </p>
+            </div>
+            <div class="portfolio-filters reveal-up">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web App</button>
+                <button class="filter-btn" data-filter="ai">AI / ML</button>
+                <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item reveal-up" data-category="fullstack">
+                    <div class="portfolio-image">
+                        <img src="images/portfolio-landscape.png" alt="E-Medicals" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">Full Stack</span>
+                            <h3 class="portfolio-title">E-Medicals</h3>
+                            <p class="portfolio-desc">Digital platform connecting patients, doctors, and pharmacies for
+                                online consultations, e-prescriptions, medicine orders, and secure medical record
+                                access.</p>
+                            <button class="portfolio-view-btn" aria-label="View project">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M7 17L17 7M17 7H7M17 7V17" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item reveal-up" data-category="ai">
+                    <div class="portfolio-image">
+                        <img src="images/portfolio-urban.png" alt="Placifly" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">AI / ML</span>
+                            <h3 class="portfolio-title">Placifly</h3>
+                            <p class="portfolio-desc">AI-Driven Placement and Learning Ecosystem — streamlining career
+                                placement with intelligent matching and personalized learning paths.</p>
+                            <button class="portfolio-view-btn" aria-label="View project">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M7 17L17 7M17 7H7M17 7V17" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item reveal-up" data-category="web">
+                    <div class="portfolio-image">
+                        <img src="images/portfolio-portrait.png" alt="InsightBI" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">Web App</span>
+                            <h3 class="portfolio-title">InsightBI</h3>
+                            <p class="portfolio-desc">AI-powered Business Intelligence web app built with React.js using
+                                machine learning and predictive analytics to turn raw data into actionable insights.</p>
+                            <button class="portfolio-view-btn" aria-label="View project">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M7 17L17 7M17 7H7M17 7V17" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CERTIFICATIONS & EDUCATION SECTION ========== -->
+    <section id="certifications" class="testimonials section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label reveal-up">
+                    <span class="label-line"></span>
+                    Credentials
+                </div>
+                <h2 class="section-title reveal-up">
+                    Certifications & <span class="accent">Education</span>
+                </h2>
+                <p class="section-subtitle reveal-up">
+                    My academic journey and professional certifications.
+                </p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal-up">
+                    <div class="testimonial-stars">🎓</div>
+                    <p class="testimonial-text" style="font-style: normal;"><strong>Certifications</strong></p>
+                    <ul
+                        style="color: var(--text-secondary); font-size: 14px; line-height: 2; padding-left: 16px; list-style: none;">
+                        <li>✦ Full Stack Web Development — Koel Menton</li>
+                        <li>✦ Google UX Design</li>
+                        <li>✦ Robotics — Acutra Tech</li>
+                        <li>✦ Diploma in Computer Application in C-Dif</li>
+                        <li>✦ Java in C-Dif</li>
+                    </ul>
+                </div>
+                <div class="testimonial-card reveal-up">
+                    <div class="testimonial-stars">📚</div>
+                    <p class="testimonial-text" style="font-style: normal;"><strong>Education</strong></p>
+                    <ul
+                        style="color: var(--text-secondary); font-size: 14px; line-height: 2; padding-left: 16px; list-style: none;">
+                        <li>✦ <strong>MCA</strong> — Lourdes Matha College of Science & Technology (2024–2026)</li>
+                        <li>✦ <strong>BCA</strong> — Christ Nagar College, Maranalloor (2021–2024)</li>
+                    </ul>
+                </div>
+                <div class="testimonial-card reveal-up">
+                    <div class="testimonial-stars">🏆</div>
+                    <p class="testimonial-text" style="font-style: normal;"><strong>Experience & Achievements</strong>
+                    </p>
+                    <ul
+                        style="color: var(--text-secondary); font-size: 14px; line-height: 2; padding-left: 16px; list-style: none;">
+                        <li>✦ <strong>NASSCOM Foundation (Ascend)</strong> — Data Analytics Intern, July 2025</li>
+                        <li>✦ Student Lead — Innovation & Entrepreneurship Development Centre (IMCST)</li>
+                        <li>✦ McLearn UX UI Designer</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="section-label reveal-up">
+                        <span class="label-line"></span>
+                        Get In Touch
+                    </div>
+                    <h2 class="section-title reveal-up">
+                        Let's Build<br>
+                        <span class="accent">Something Amazing</span>
+                    </h2>
+                    <p class="contact-text reveal-up">
+                        Have a project in mind or looking for a dedicated developer? I'd love to hear about it. Let's
+                        work together and create something extraordinary.
+                    </p>
+                    <div class="contact-details reveal-up">
+                        <div class="contact-detail-item">
+                            <div class="contact-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5">
+                                    <path
+                                        d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="detail-label">Email</span>
+                                <a href="mailto:nikhilp2003@gmail.com">nikhilp2003@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="contact-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="detail-label">Phone</span>
+                                <a href="tel:+918892013221">+91 8892013221</a>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="contact-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.5">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+                                    <circle cx="12" cy="10" r="3" />
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="detail-label">Location</span>
+                                <span>India</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links reveal-up">
+                        <a href="https://www.linkedin.com/in/nikhilftp" target="_blank" class="social-link"
+                            aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path
+                                    d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 6a2 2 0 100-4 2 2 0 000 4z" />
+                            </svg>
+                        </a>
+                        <a href="mailto:nikhilp2003@gmail.com" class="social-link" aria-label="Email">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path
+                                    d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="GitHub">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path
+                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path
+                                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper reveal-up">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder=" " required>
+                            <label for="name">Your Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder=" " required>
+                            <label for="email">Email Address</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder=" " required>
+                            <label for="subject">Subject</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="4" placeholder=" " required></textarea>
+                            <label for="message">Your Message</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg btn-full">
+                            <span>Send Message</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo">
+                        <span class="logo-icon">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                <rect x="2" y="2" width="28" height="28" rx="6" stroke="currentColor"
+                                    stroke-width="2" />
+                                <path d="M10 22V10l6 8 6-8v12" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                                <circle cx="25" cy="7" r="2" fill="var(--accent)" />
+                            </svg>
+                        </span>
+                        <span class="logo-text">Nikhil<span class="accent">P</span></span>
+                    </a>
+                    <p class="footer-desc">Aspiring Web Developer building innovative digital solutions. Let's connect
+                        and create something extraordinary together.</p>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Quick Links</h4>
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#services">Services</a>
+                    <a href="#portfolio">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Services</h4>
+                    <a href="#services">Front-End Dev</a>
+                    <a href="#services">UX/UI Design</a>
+                    <a href="#services">Full Stack</a>
+                    <a href="#services">Data Analytics</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Nikhil P. All rights reserved.</p>
+                <a href="#home" class="back-to-top" aria-label="Back to top">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 15l-6-6-6 6" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
